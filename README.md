@@ -1,7 +1,9 @@
+#### **`KUZAI AND KUZCHAT`**
 
-## **`KUZAI AND KUZCHAT`**
 
-### **`LLM Research Repository`**
+---
+
+#### **`LLM RESEARCH REPOSITORY`**
 
 **`Dedicated to exploring and documenting research on large language models (LLMs)`**. 
 _____________________________________________________________________________________________
@@ -21,6 +23,9 @@ modifying, models and Modelfiles.**
 
 **It is distributed under the GNU General Public License (GPL) v3 or later, ensuring it is free and open-source software.**
 
+
+---
+
 #### **`FEATURES`**
 
 **KuzAI organizes its functionalities into three main sections --> **Models**, **Modelfiles**, and **Parameters**. \
@@ -37,6 +42,9 @@ ________________________________________________________________________________
     --> Quit --> Exit the application.
 
 
+
+---
+
 #### **`2. MODELS SECTION`**
 
 **`This section allows you to interact with models already installed in Ollama.`** 
@@ -50,6 +58,9 @@ ________________________________________________________________________________
     --> Back to Main Menu
     --> Quit --> Exits the application
 
+
+
+---
 
 #### **`3. MODELFILES SECTION`**
 
@@ -86,6 +97,9 @@ It requires this directory to exist, otherwise, the script will exit with an err
     --> Quit --> Exits the application
 
 
+
+---
+
 #### **`4. PARAMETERS SECTION`**
 
 **`This section is dedicated to viewing parameter files stored in the Parameters-Section/ directory.`** 
@@ -102,6 +116,9 @@ It requires this directory to exist, otherwise, the script will exit with an err
     --> Quit --> Exits the application
 
 
+
+---
+
 #### **`HOW IT WORKS`**
 
 **`Execution Flow`**
@@ -112,12 +129,18 @@ Within each section, a submenu provides specific tasks
 Tasks prompt for additional input (e.g., model names or file numbers) where necessary
 After completing a task, the submenu reappears unless the user chooses to go back or quit
 
-#### **`Ollama Set-Up`**
+
+---
+
+#### **`OLLAMA SET-UP`**
 
     --> curl -fsSL https://ollama.com/install.sh | sh
 The script assumes the ollama command-line tool is installed and configured
 
-#### **`Local System`**
+
+---
+
+#### **`LOCAL SYSTEM`**
 
     --> apt install git nano 
     --> git clone https://github.com/Kusanagi8200/KuzAI.git
@@ -167,6 +190,9 @@ ________________________________________________________________________________
     Model Launcher --> List and Start/Stop Model on click. 
     
 
+
+---
+
 #### **`REQUIRED SOFTWARE`**
 
     Apache2 --> Web server to host the application.
@@ -180,10 +206,16 @@ ________________________________________________________________________________
     Ensure the API is accessible at http://$IP:11434 (adjust the IP based on your network setup).
    
 
+
+---
+
 #### **`DEPENDENCIES`**
 
     No external frameworks or libraries are required. The project uses plain HTML, CSS, and vanilla JavaScript.
 
+
+
+---
 
 #### **`INSTALLATION`**
 
@@ -193,19 +225,31 @@ ________________________________________________________________________________
     cd KuzAI
 
 
+
+---
+
 #### **`SET UP APACHE2`**
 
     Copy the project files to Apache’s default directory (e.g., /var/www/html)
     cp -r . /var/www/html/kuzai
+
+
+---
 
 #### **`ENSURE PROPER PERMISSIONS`**
 
     chown -R www-data --> www-data /var/www/html/kuzai
 
 
-#### **`RUN OLLAMA WITH THE KuzAI MODEL`**
+
+---
+
+#### **`RUN OLLAMA WITH THE KUZAI MODEL`**
 
     ollama run $MODEL
+
+
+---
 
 #### **`CONFIGURE THE PROXY FOR THE API`**
 
@@ -230,6 +274,9 @@ npm install express node-fetch
 
     http://localhost:3000/proxy
 
+
+---
+
 #### **`FRONT END CONFIGURATION`**
 
 **`In script.js, ensure the chatbot calls the proxy instead of the Ollama API directly`**
@@ -240,13 +287,19 @@ npm install express node-fetch
       body --> JSON.stringify({ prompt })
     });
 
-#### **`CORS Support`**
+
+---
+
+#### **`CORS SUPPORT`**
 
 **`The proxy automatically adds CORS headers so the front-end can communicate with it from any origin`**
 
     Access-Control-Allow-Origin --> *
     Access-Control-Allow-Methods --> POST, GET, OPTIONS
     Access-Control-Allow-Headers --> Content-Type 
+
+
+---
 
 #### **`ACCESS THE APPLICATION`**
 

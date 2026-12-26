@@ -1,5 +1,11 @@
 #### **`KUZAI AND KUZCHAT`**
 
+![GitHub KuzAI](https://img.shields.io/badge/%20%20%20GitHub%20%20%20-%20%20%20KuzAI%20%20%20-blue?style=for-the-badge&logo=github)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![OLLAMA](https://img.shields.io/badge/OLLAMA-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![License](https://img.shields.io/badge/OpenSource-green?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-0.3.25-orange?style=for-the-badge)
+
 
 ---
 
@@ -8,11 +14,15 @@
 **`Dedicated to exploring and documenting research on large language models (LLMs)`**. 
 _____________________________________________________________________________________________
 
-![GitHub KuzAI](https://img.shields.io/badge/%20%20%20GitHub%20%20%20-%20%20%20KuzAI%20%20%20-blue?style=for-the-badge&logo=github)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![OLLAMA](https://img.shields.io/badge/OLLAMA-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![License](https://img.shields.io/badge/OpenSource-green?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-0.3.25-orange?style=for-the-badge)
+
+---
+
+#### **`TABLE OF CONTENTS`**
+
+Select a section to expand or collapse its contents. All sections are closed by default.
+
+<details>
+<summary><strong><code>KUZAI - OLLAMA MODEL MANAGEMENT</code></strong></summary>
 
 ### **`1 --> KuzAI - Bash App for Ollama Model Management`**
 ![KuzAI](KuzAI.png)
@@ -24,12 +34,23 @@ modifying, models and Modelfiles.**
 **It is distributed under the GNU General Public License (GPL) v3 or later, ensuring it is free and open-source software.**
 
 
+</details>
+
+<details>
+<summary><strong><code>KUZAI - FEATURES</code></strong></summary>
+
 ---
 
 #### **`FEATURES`**
 
 **KuzAI organizes its functionalities into three main sections --> **Models**, **Modelfiles**, and **Parameters**. \
 Below is a detailed breakdown of what the application can do.**
+
+</details>
+
+<details>
+<summary><strong><code>1. MAIN MENU</code></strong></summary>
+
 _____________________________________________________________________________________________
 
 #### **`1. MAIN MENU`**
@@ -42,6 +63,11 @@ ________________________________________________________________________________
     --> Quit --> Exit the application.
 
 
+
+</details>
+
+<details>
+<summary><strong><code>2. MODELS SECTION</code></strong></summary>
 
 ---
 
@@ -59,6 +85,11 @@ ________________________________________________________________________________
     --> Quit --> Exits the application
 
 
+
+</details>
+
+<details>
+<summary><strong><code>3. MODELFILES SECTION</code></strong></summary>
 
 ---
 
@@ -98,6 +129,11 @@ It requires this directory to exist, otherwise, the script will exit with an err
 
 
 
+</details>
+
+<details>
+<summary><strong><code>4. PARAMETERS SECTION</code></strong></summary>
+
 ---
 
 #### **`4. PARAMETERS SECTION`**
@@ -116,6 +152,11 @@ It requires this directory to exist, otherwise, the script will exit with an err
     --> Quit --> Exits the application
 
 
+
+</details>
+
+<details>
+<summary><strong><code>HOW IT WORKS</code></strong></summary>
 
 ---
 
@@ -165,6 +206,11 @@ ________________________________________________________________________________
 ![License](https://img.shields.io/badge/OpenSource-green?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-0.5.25-orange?style=for-the-badge)
 
+</details>
+
+<details>
+<summary><strong><code>KUZCHAT - LOCAL CHATBOT INTERFACE</code></strong></summary>
+
 ### **`2 ---> KuzChat - Enjoy the discussion with local Chatbot Interface connected to your models`**
 
 **KuzChat is a simple web application that allows users to interact with an AI model through a chat interface. \
@@ -191,6 +237,11 @@ ________________________________________________________________________________
     
 
 
+</details>
+
+<details>
+<summary><strong><code>KUZCHAT - REQUIRED SOFTWARE</code></strong></summary>
+
 ---
 
 #### **`REQUIRED SOFTWARE`**
@@ -214,6 +265,11 @@ ________________________________________________________________________________
     No external frameworks or libraries are required. The project uses plain HTML, CSS, and vanilla JavaScript.
 
 
+
+</details>
+
+<details>
+<summary><strong><code>KUZCHAT - INSTALLATION</code></strong></summary>
 
 ---
 
@@ -248,6 +304,11 @@ ________________________________________________________________________________
 
     ollama run $MODEL
 
+
+</details>
+
+<details>
+<summary><strong><code>KUZCHAT - API PROXY AND FRONTEND</code></strong></summary>
 
 ---
 
@@ -299,6 +360,11 @@ npm install express node-fetch
     Access-Control-Allow-Headers --> Content-Type 
 
 
+</details>
+
+<details>
+<summary><strong><code>ACCESS THE APPLICATION</code></strong></summary>
+
 ---
 
 #### **`ACCESS THE APPLICATION`**
@@ -307,6 +373,11 @@ Open a browser and navigate to -->
     
     http://localhost/kuzai (replace localhost with your server’s IP if needed).
 
+
+</details>
+
+<details>
+<summary><strong><code>PROJECT STRUCTURE</code></strong></summary>
 
 _____________________________________________________________________________________________
 
@@ -317,6 +388,11 @@ ________________________________________________________________________________
 **`styles.css -->`** Defines the app’s styling (not provided here; create it based on your preferences).
 
 **`script.js -->`** Handles the JavaScript logic, including sending messages and receiving streaming responses.
+
+</details>
+
+<details>
+<summary><strong><code>WORKFLOW</code></strong></summary>
 
 _____________________________________________________________________________________________
 
@@ -334,6 +410,11 @@ Data is decoded and appended to a bot-message div in real-time.
 **`Error Handling -->`** If the request is aborted, "ABORTED - TRY AGAIN" is displayed.
 For network or other errors, "ERROR - TRY AGAIN" is shown.
 
+</details>
+
+<details>
+<summary><strong><code>TECHNICAL DETAILS</code></strong></summary>
+
 _____________________________________________________________________________________________
 
 #### **`TECHNICAL DETAILS`**
@@ -342,6 +423,11 @@ ________________________________________________________________________________
 Ensure this matches your Ollama server’s address.
 
 **`Response Format -->`** The API returns JSON data line-by-line, with a response key containing the generated text.
+
+</details>
+
+<details>
+<summary><strong><code>CUSTOMIZATION</code></strong></summary>
 
 _____________________________________________________________________________________________
 
@@ -353,6 +439,11 @@ ________________________________________________________________________________
 
 **`Styling -->`** Modify styles.css to customize the look and feel.
 
+</details>
+
+<details>
+<summary><strong><code>LIMITATIONS</code></strong></summary>
+
 _____________________________________________________________________________________________
 
 #### **`LIMITATIONS`**
@@ -361,6 +452,8 @@ The app relies on a local Ollama instance, **it won’t work without it.**
 Basic error handling on the client side (only simple messages).
     
 _____________________________________________________________________________________________
+
+</details>
 
 ---
 
